@@ -1,5 +1,25 @@
+# Python
 .venv/
+venv/
 __pycache__/
 *.pyc
-.DS_Store
+*.egg-info/
+.pytest_cache/
+
+# Local config
+.env
+.env.*
+!.env.example
 .streamlit/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Output from the README examples
+sample.cbc
+sample.ctr
+sample.dec.txt
+out.hex
